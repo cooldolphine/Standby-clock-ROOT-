@@ -7,6 +7,15 @@ An iPhone-StandBy-style **lock-screen clock for rooted Android**. Lock your phon
 > This is an independent hobby project. It is not affiliated with Apple, and "StandBy" is Apple's name for their feature.
 
 <!-- Add screenshots here, for example:
+<img width="2400" height="1080" alt="Screenshot_2026_12_02_12_16_39_32_cd73159b2b6bd14edaacb7621b930c5b" src="https://github.com/user-attachments/assets/26c1f678-1f3c-47bd-846c-1dce6a4ffc18" />
+<img width="2400" height="1080" alt="Screenshot_2026_12_02_12_16_43_37_cd73159b2b6bd14edaacb7621b930c5b" src="https://github.com/user-attachments/assets/1e617492-81ad-4d98-ba53-932ba44bcb7b" />
+<img width="2400" height="1080" alt="6088969269073876993" src="https://github.com/user-attachments/assets/52e1e4d3-3098-4165-b128-2bf2de6ae6ae" />
+<img width="2400" height="1080" alt="Screenshot_2026_12_02_12_16_21_51_cd73159b2b6bd14edaacb7621b930c5b" src="https://github.com/user-attachments/assets/e0fd9f01-f4bf-4b64-8732-31cc4ab2acd8" />
+<img width="2400" height="1080" alt="Screenshot_2026_12_02_12_16_05_31_cd73159b2b6bd14edaacb7621b930c5b" src="https://github.com/user-attachments/assets/d260b6c3-71d0-414c-9a48-5d9f637e0521" />
+<img width="2400" height="1080" alt="Screenshot_2026_12_02_12_16_12_63_cd73159b2b6bd14edaacb7621b930c5b" src="https://github.com/user-attachments/assets/fd2de8f4-a7f2-4e37-89a1-91b0dd06b59e" />
+<img width="2400" height="1080" alt="Screenshot_2026_12_02_12_16_30_25_cd73159b2b6bd14edaacb7621b930c5b" src="https://github.com/user-attachments/assets/0028249a-04c4-4392-b52a-95ae2d572b14" />
+<img width="2400" height="1080" alt="Screenshot_2026_12_02_12_16_34_41_cd73159b2b6bd14edaacb7621b930c5b" src="https://github.com/user-attachments/assets/693f7138-6665-4364-9d68-a71df4342bc7" />
+
 ![Round clock](docs/round.jpg) ![Stocks](docs/stocks.jpg) ![Notification card](docs/notification.jpg)
 -->
 
