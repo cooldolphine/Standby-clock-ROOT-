@@ -111,19 +111,6 @@ To tell a **double-tap on the lock screen** from the **power button** and from t
 
 Nothing is sent anywhere else. Crash notes stay on the phone.
 
-## Build from source
-
-Requirements: Android Studio (Koala or newer) or Gradle 8.9, JDK 17, Android SDK platform 35.
-
-```bash
-# Android Studio: File > Open the project folder, wait for the sync, then Build > Build APK(s)
-# or from a terminal with Gradle installed:
-gradle assembleDebug
-# result: app/build/outputs/apk/debug/app-debug.apk
-```
-
-A GitHub Actions workflow (`.github/workflows/build.yml`) builds the debug APK on every push, which is a quick way to check that the code still compiles. For a release APK use **Build > Generate Signed App Bundle / APK** with your own keystore, and keep that keystore private.
-
 ## Troubleshooting
 
 - **The clock never appears:** check that the service is started, the phone has a screen lock, and that the app is not battery-restricted. Realme / Oppo / Xiaomi phones also have an "auto-launch" or "background activity" switch for the app.
