@@ -6,7 +6,7 @@ An iPhone-StandBy-style **lock-screen clock for rooted Android**. Lock your phon
 > Built and used daily on a Realme GT 2 (Android 15, Realme UI 6.0, rooted). Other phones should work but are untested.
 > This is an independent hobby project. It is not affiliated with Apple, and "StandBy" is Apple's name for their feature.
 
-<!-- Add screenshots here, for example:
+## Screenshots :-
 <img width="2400" height="1080" alt="Screenshot_2026_12_02_12_16_39_32_cd73159b2b6bd14edaacb7621b930c5b" src="https://github.com/user-attachments/assets/26c1f678-1f3c-47bd-846c-1dce6a4ffc18" />
 <img width="2400" height="1080" alt="Screenshot_2026_12_02_12_16_43_37_cd73159b2b6bd14edaacb7621b930c5b" src="https://github.com/user-attachments/assets/1e617492-81ad-4d98-ba53-932ba44bcb7b" />
 <img width="2400" height="1080" alt="6088969269073876993" src="https://github.com/user-attachments/assets/52e1e4d3-3098-4165-b128-2bf2de6ae6ae" />
@@ -16,8 +16,7 @@ An iPhone-StandBy-style **lock-screen clock for rooted Android**. Lock your phon
 <img width="2400" height="1080" alt="Screenshot_2026_12_02_12_16_30_25_cd73159b2b6bd14edaacb7621b930c5b" src="https://github.com/user-attachments/assets/0028249a-04c4-4392-b52a-95ae2d572b14" />
 <img width="2400" height="1080" alt="Screenshot_2026_12_02_12_16_34_41_cd73159b2b6bd14edaacb7621b930c5b" src="https://github.com/user-attachments/assets/693f7138-6665-4364-9d68-a71df4342bc7" />
 
-![Round clock](docs/round.jpg) ![Stocks](docs/stocks.jpg) ![Notification card](docs/notification.jpg)
--->
+
 
 ## Highlights
 
