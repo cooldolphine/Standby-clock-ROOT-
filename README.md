@@ -1,5 +1,4 @@
-[README.md](https://github.com/user-attachments/files/35726482/README.md)
-# StandBy Clock
+[README.md](https://github.com/user-attachments/files/35902149/README.md)[Up# StandBy Clock
 
 An iPhone-StandBy-style **lock-screen clock for rooted Android**. Lock your phone, lay it down in landscape, and a full-screen clock with two swipeable widget stacks fades in over the lock screen. Unlock it, turn it upright, or double-tap and it goes away again.
 
@@ -15,8 +14,6 @@ An iPhone-StandBy-style **lock-screen clock for rooted Android**. Lock your phon
 <img width="2400" height="1080" alt="Screenshot_2026_12_02_12_16_12_63_cd73159b2b6bd14edaacb7621b930c5b" src="https://github.com/user-attachments/assets/fd2de8f4-a7f2-4e37-89a1-91b0dd06b59e" />
 <img width="2400" height="1080" alt="Screenshot_2026_12_02_12_16_30_25_cd73159b2b6bd14edaacb7621b930c5b" src="https://github.com/user-attachments/assets/0028249a-04c4-4392-b52a-95ae2d572b14" />
 <img width="2400" height="1080" alt="Screenshot_2026_12_02_12_16_34_41_cd73159b2b6bd14edaacb7621b930c5b" src="https://github.com/user-attachments/assets/693f7138-6665-4364-9d68-a71df4342bc7" />
-
-
 
 ## Highlights
 
@@ -90,10 +87,10 @@ A full-screen card shows the app, sender and message. In settings you can hide o
 | Location (coarse) | Weather and sun position for your area. A city can be typed instead |
 | Location (fine) + Wi-Fi state | Only to read the Wi-Fi name for the Desk profile |
 | Calendar | Calendar and Calendar events widgets |
-| Notifications | The service notification, timer and pomodoro alerts |
+| Notifications | The service notification and timer alerts |
 | Notification access (set in Android settings) | Showing notifications on the clock, unread icons, music controls |
 | Foreground service, wake lock | Watching charger / orientation / lock state, and waking the screen |
-| Exact alarms, vibrate | Timer and Pomodoro |
+| Exact alarms, vibrate | Timer |
 | Display over other apps | Lets the clock open from the background |
 | Bluetooth connect | Car profile |
 | Query all packages | App names and icons for notifications and "open the app" |
@@ -119,6 +116,19 @@ To tell a **double-tap on the lock screen** from the **power button** and from t
 
 Nothing is sent anywhere else. Crash notes stay on the phone.
 
+## Build from source
+
+Requirements: Android Studio (Koala or newer) or Gradle 8.9, JDK 17, Android SDK platform 35.
+
+```bash
+# Android Studio: File > Open the project folder, wait for the sync, then Build > Build APK(s)
+# or from a terminal with Gradle installed:
+gradle assembleDebug
+# result: app/build/outputs/apk/debug/app-debug.apk
+```
+
+A GitHub Actions workflow (`.github/workflows/build.yml`) builds the debug APK on every push, which is a quick way to check that the code still compiles. For a release APK use **Build > Generate Signed App Bundle / APK** with your own keystore, and keep that keystore private.
+
 ## Troubleshooting
 
 - **The clock never appears:** check that the service is started, the phone has a screen lock, and that the app is not battery-restricted. Realme / Oppo / Xiaomi phones also have an "auto-launch" or "background activity" switch for the app.
@@ -129,4 +139,9 @@ Nothing is sent anywhere else. Crash notes stay on the phone.
 
 ## License
 
-Choose a license and add a `LICENSE` file (MIT is a common simple choice for a project like this).
+MIT License. See [LICENSE](LICENSE). (Change this line if you pick a different license.)
+loading README.md…]()
+
+
+
+
