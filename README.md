@@ -1,4 +1,4 @@
-[README.md](https://github.com/user-attachments/files/35902149/README.md)[Up# StandBy Clock
+[README.md](https://github.com/user-attachments/files/35902149/README.md)[ StandBy Clock
 
 An iPhone-StandBy-style **lock-screen clock for rooted Android**. Lock your phone, lay it down in landscape, and a full-screen clock with two swipeable widget stacks fades in over the lock screen. Unlock it, turn it upright, or double-tap and it goes away again.
 
